@@ -1,0 +1,101 @@
+:root {
+    --bg: #f4f6f8;
+    --surface: #ffffff;
+    --text: #1f2933;
+    --accent: #2f6fdb;
+    --border: #d5dce4;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+.container__title {
+    margin: 0 0 24px;
+    font-size: 28px;
+}
+
+.panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.panel__title {
+    margin: 0 0 16px;
+    font-size: 20px;
+}
+
+.device-list {
+    margin: 0 0 20px;
+    padding-left: 20px;
+}
+
+.device-list__item {
+    padding: 6px 0;
+    border-bottom: 1px dashed var(--border);
+}
+
+.device-list__item:last-child {
+    border-bottom: none;
+}
+
+.form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+.form__label {
+    width: 100%;
+    font-size: 14px;
+}
+
+.form__input {
+    flex: 1 1 220px;
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.btn {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 6px;
+    background: var(--accent);
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #2457ad;
+}
+
+.hint {
+    margin: 12px 0 0;
+    min-height: 20px;
+    font-size: 14px;
+    color: #3e6b2f;
+}
+
+.logo {
+    display: block;
+    margin: 20px auto 0;
+}
