@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Панель оператора РЭС: список устройств и добавление нового оборудования.">
+    <title>Панель РЭС | Список устройств</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main class="container">
+        <h1 class="container__title">Панель оператора РЭС</h1>
+
+        <section class="panel" aria-labelledby="devices-title">
+            <h2 class="panel__title" id="devices-title">Устройства на линии</h2>
+
+            <ul class="device-list" id="device-list">
+                <li class="device-list__item">Трансформатор Т-1</li>
+                <li class="device-list__item">Выключатель В-2</li>
+                <li class="device-list__item">Счётчик С-3</li>
+            </ul>
+
+            <form class="form" id="device-form">
+                <label class="form__label" for="device-name">Название устройства:</label>
+                <input
+                    class="form__input"
+                    type="text"
+                    id="device-name"
+                    name="device-name"
+                    placeholder="Например, Реле Р-4"
+                    required>
+                <button class="btn" type="submit">Добавить устройство</button>
+            </form>
+
+            <p class="hint" id="hint" role="status" aria-live="polite"></p>
+        </section>
+
+        <!-- Проблема доступности: изображение без alt -->
+        <img src="img/logo.png" class="logo" width="120" height="120">
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
